@@ -1,0 +1,10 @@
+server:
+  port: 8083
+
+spring:
+  security:
+    oauth2:
+      resourceserver:
+        jwt:
+          # URL tới JWKS (JSON Web Key Set), có thể là của Keycloak, Okta, hoặc Auth0
+          jwk-set-uri: http://localhost:8083/.well-known/jwks.json  # Sửa lại URL phù hợp nếu dùng dịch vụ khác
